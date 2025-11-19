@@ -1,11 +1,12 @@
-<script setup></script>
+<script setup>
+import '@/style/main.css';
+import Loader from '@/components/Loader.vue';
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <main class="max-w-site mx-auto">
+    <Loader />
+  </main>
 </template>
 
 <style scoped></style>
